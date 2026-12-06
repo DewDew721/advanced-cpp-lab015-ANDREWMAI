@@ -33,9 +33,7 @@ bool Graph::addVertex(const Vertex& vertex) {
 }
 
 bool Graph::addEdge(const Vertex& from, const Vertex& to, int weight) {
-    if (!containsVertex(from) || !containsVertex(to)) {
-        return false;
-    }
+   
     if (containsEdge(from, to)) {
         return false;
     }
